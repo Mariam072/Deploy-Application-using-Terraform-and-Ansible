@@ -1,0 +1,17 @@
+# Terraform state and cache
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# OS files
+*.swp
+.DS_Store
+
+# SSH keys
+*.pem
+*.key
+
+# IDE files
+.vscode/
+.idea/
