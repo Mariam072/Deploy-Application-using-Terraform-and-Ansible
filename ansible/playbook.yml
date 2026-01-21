@@ -1,0 +1,64 @@
+- name: Configure web server
+  hosts: all
+  become: true
+
+  tasks:
+    - name: Install Apache
+      yum:
+        name: httpd
+        state: present
+
+    - name: Start Apache
+      service:
+        name: httpd
+        state: started
+        enabled: true
+
+    - name: Deploy Hello World page
+      copy:
+        content: |
+          <!DOCTYPE html>
+          <html lang="en">
+          <head>
+              <meta charset="UTF-8">
+              <meta name="viewport" content="width=device-width, initial-scale=1.0">
+              <title>Welcome to Terraform + Ansible</title>
+              <style>
+                  body {
+                      background: linear-gradient(to right, #ff7e5f, #feb47b);
+                      font-family: 'Arial', sans-serif;
+                      color: #fff;
+                      display: flex;
+                      flex-direction: column;
+                      justify-content: center;
+                      align-items: center;
+                      height: 100vh;
+                      margin: 0;
+                      text-align: center;
+                  }
+                  h1 {
+                      font-size: 4em;
+                      margin-bottom: 0;
+                      text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+                  }
+                  p {
+                      font-size: 1.5em;
+                      margin-top: 0;
+                  }
+                  .container {
+                      background: rgba(0,0,0,0.2);
+                      padding: 40px;
+                      border-radius: 20px;
+                      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+                  }
+              </style>
+          </head>
+          <body>
+              <div class="container">
+                  <h1>Hello World - Marioma 🚀</h1>
+                  <p>From <strong>Terraform + Ansible</strong> on {{ ansible_hostname }}</p>
+                  <p>Welcome to your amazing cloud journey!</p>
+              </div>
+          </body>
+          </html>
+        dest: /var/www/html/index.html
