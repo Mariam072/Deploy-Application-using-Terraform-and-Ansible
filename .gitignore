@@ -2,6 +2,7 @@
 *.tfstate
 *.tfstate.*
 .terraform/
+.provider.tf
 .terraform.lock.hcl
 
 # OS files
