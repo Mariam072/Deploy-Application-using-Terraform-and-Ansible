@@ -8,15 +8,42 @@ Terraform + Ansible EC2 Web Server Project
 
 
 
-Project Overview
+🌐 Terraform + Ansible EC2 Web Server Project 🚀
 
-This project automates the deployment of a beautiful “Hello World” web page on an AWS EC2 instance using:
 
-Terraform for provisioning AWS infrastructure (VPC, Subnets, Security Groups, EC2)
 
-Ansible for configuring the web server and deploying HTML content
 
-The web page is styled with CSS gradients, shadowed containers, and dynamically displays the EC2 hostname.
+
+
+
+
+✨ Project Description
+
+Deploy a stunning web page automatically on AWS using Terraform and Ansible!
+
+Terraform provisions the cloud infrastructure (VPC, subnet, EC2, security groups)
+
+Ansible configures the EC2 instance and deploys a dynamic “Hello World” page
+
+Modern, gradient-styled landing page with hostname displayed for each instance
+
+This project is perfect for DevOps enthusiasts and cloud learners who want to see infrastructure as code + automation in action.
+
+🌄 Demo Preview
+
+Here’s what the web page looks like when deployed:
+
+Tip: Replace this image with a real screenshot from your EC2 deployment. You can take a snapshot of your browser showing the page and save it as demo-preview.png in the repo.
+
+📦 Architecture Overview
+
+VPC & Subnet for network isolation
+
+EC2 Instance for hosting the web server
+
+Security Groups to allow SSH & HTTP access
+
+Ansible Playbook deploys Apache and the styled HTML page
 
 Architecture
 Terraform Module Structure:
